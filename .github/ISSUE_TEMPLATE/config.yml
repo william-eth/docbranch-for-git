@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 回報安全性弱點 / Report a security vulnerability
+    url: https://github.com/william-eth/docbranch-for-git/security/advisories/new
+    about: 請不要在公開的 issue 描述弱點，從這裡私下回報。 / Please do not describe a vulnerability in a public issue. Report it privately here.
+  - name: 使用說明 / Usage guide
+    url: https://william-eth.github.io/docbranch-for-git/docs/usage
+    about: 怎麼操作、畫面上的東西是什麼意思（繁體中文）。 / How to work with DocBranch (in Traditional Chinese).

@@ -1,0 +1,31 @@
+name: 提出建議 / Suggest an improvement
+description: 想要的功能，或哪裡可以更好用。 / A feature you would like, or something that could be easier to use.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **這一頁任何人都看得到。請不要附上真實的文件或個人資料。**
+
+        **Everyone can read this page. Please do not attach real documents or personal data.**
+  - type: textarea
+    id: need
+    attributes:
+      label: 您想做到什麼 / What you want to do
+      description: 先說您遇到的情況，再說希望 DocBranch 怎麼幫忙。 / Describe your situation first, then how DocBranch could help.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: 現在怎麼處理 / What you do today
+      description: 可以不填。 / Optional.
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: 送出前 / Before you submit
+      options:
+        - label: 我確認這裡沒有真實的文件內容、個人資料或資料夾路徑。 / I confirm that nothing here is real document content, personal data or a folder path.
+          required: true

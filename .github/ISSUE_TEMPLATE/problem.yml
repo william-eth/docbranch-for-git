@@ -1,0 +1,64 @@
+name: 回報問題 / Report a problem
+description: 程式出錯、差異顯示得不對，或和說明寫的不一樣。 / Something failed, a difference is shown wrongly, or DocBranch does not do what the guide says.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **這一頁任何人都看得到。請不要附上真實的文件或個人資料。**
+
+        - 不要上傳工作上的 Word、Excel 檔，也不要貼上其中的內容、檔名或資料夾路徑。
+        - 截圖前請確認畫面上沒有真實的內容；可以改用自己編的範例重現問題。
+        - 安全性弱點請不要寫在這裡，改用上一頁的「回報安全性弱點」。
+
+        **Everyone can read this page. Please do not attach real documents or personal data.**
+
+        - Do not upload Word or Excel files from your work, and do not paste their content, file names or folder paths.
+        - Before adding a screenshot, check that it shows no real content. An example you made up yourself works just as well.
+        - Do not describe a security vulnerability here. Use "Report a security vulnerability" on the previous page.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 發生了什麼事 / What happened
+      description: 您看到什麼，原本預期看到什麼。 / What you saw, and what you expected to see.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎麼重現 / Steps to reproduce
+      description: 一步一步寫，例如「開啟資料夾 → 選一個版本 → 點一個 Excel 檔」。 / One step at a time, for example "Open a folder, pick a version, select an Excel file".
+    validations:
+      required: true
+  - type: dropdown
+    id: file-kind
+    attributes:
+      label: 和哪一種檔案有關 / Which kind of file
+      options:
+        - Word
+        - Excel
+        - 文字檔 / Text file
+        - 和檔案無關 / Not about a file
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DocBranch 的版本 / DocBranch version
+      description: 在「設定」的「關於」可以看到。 / Shown under "About" in Settings.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 的版本 / Windows version
+      description: 例如 Windows 11 24H2。 / For example Windows 11 24H2.
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: 送出前 / Before you submit
+      options:
+        - label: 我確認這裡沒有真實的文件內容、個人資料或資料夾路徑。 / I confirm that nothing here is real document content, personal data or a folder path.
+          required: true
