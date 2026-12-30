@@ -2,6 +2,8 @@
 
 > 給誰看：DocBranch 的使用者，以及要回報安全性弱點的人。
 
+In English: [reporting a security issue](README.en.md#reporting-a-security-issue).
+
 ## 設計原則
 
 DocBranch 會讀取使用者電腦上的文件與 Git repo，因此以「資料只留在本機」為前提設計：
