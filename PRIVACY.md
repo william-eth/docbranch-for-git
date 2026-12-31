@@ -2,7 +2,7 @@
 
 > 給誰看：DocBranch 的使用者。An English version follows the Chinese one.
 
-最後更新：2026-12-30
+最後更新：2026-12-31
 
 ## 重點
 
@@ -18,7 +18,7 @@
 | 資料 | 用途 | 存放的位置 |
 | --- | --- | --- |
 | 您開啟的資料夾裡的檔案與版本紀錄 | 顯示兩個版本之間的差異 | 只在這台電腦的記憶體裡處理，不另存副本 |
-| 語言、您指定的 Git 位置、視窗的位置與大小 | 下次開啟時維持您的選擇 | DocBranch 自己的資料夾 |
+| 語言、您指定的 Git 位置、視窗的位置與大小、是否看過畫面導覽 | 下次開啟時維持您的選擇 | DocBranch 自己的資料夾 |
 | 最近開啟過的資料夾、每個分支要和哪一個分支比較 | 讓您不必重選 | DocBranch 自己的資料夾 |
 
 - DocBranch 自己的資料夾在這台電腦上，由 Windows 管理。解除安裝 DocBranch 時，Windows 會把它一併移除。
@@ -81,7 +81,7 @@ DocBranch 是工作用的工具，不是為兒童設計的。它不向任何年�
 
 ## English
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ### Summary
 
@@ -97,7 +97,7 @@ Last updated: 2026-12-30
 | Data | Purpose | Where it is kept |
 | --- | --- | --- |
 | Files and version history of the folder you open | To show what changed between two versions | Processed in memory on this computer; no extra copy is kept |
-| Language, the Git location you chose, window position and size | To keep your choices for next time | DocBranch's own folder |
+| Language, the Git location you chose, window position and size, whether you have seen the tour of the screen | To keep your choices for next time | DocBranch's own folder |
 | Recently opened folders, and which branch each branch is compared with | So you need not choose again | DocBranch's own folder |
 
 - DocBranch's own folder is on this computer and is managed by Windows. Uninstalling DocBranch removes it.
