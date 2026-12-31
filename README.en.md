@@ -44,7 +44,7 @@ The interface is available in English and Traditional Chinese.
 - Only when you press "Sync" does your own Git send versions to the repo this folder is set up with.
 - Microsoft Word and Excel do not need to be installed. Your files stay ordinary Office files.
 
-See the [privacy policy](PRIVACY.md#english). How this is done, and its known limits, are on the [security page](SECURITY.md) (in Traditional Chinese).
+See the [privacy policy](PRIVACY.md#english). How this is done is on the [security page](SECURITY.md), and what it does not cover is on the page of [known limits](docs/security-limits.md) (both in Traditional Chinese).
 
 ## Supported files
 

@@ -40,7 +40,7 @@ DocBranch 底層用的是 Git，但畫面上說的是「版本」「同步」「
 - 只有您按下「同步」時，才由您自己的 Git 把版本送到這個資料夾設定的 repo。
 - 不需要安裝 Microsoft Word 或 Excel。檔案仍是原本的 Office 檔。
 
-做法與已知的限制寫在[安全性說明](SECURITY.md)。
+做法寫在[安全性說明](SECURITY.md)，管不到的情況列在[安全性的已知限制](docs/security-limits.md)。
 
 ## 支援的檔案
 
