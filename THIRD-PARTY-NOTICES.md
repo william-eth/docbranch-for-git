@@ -156,9 +156,9 @@ GitHub Actions 一律鎖定完整的 commit SHA：
 | `actions/upload-artifact` | v7.0.2 | `cf430e030ddbb5b0abf93d22962f4752f3646cd9` | MIT |
 <!-- actions:end -->
 
-`actions/upload-artifact` 有四個用途，只有第一個會在 PR 上執行：
+`actions/upload-artifact` 有四個用途。CI 目前只在合併進 `main` 之後與手動觸發時執行，PR 上不執行：
 
-- 每次執行 CI 時（包含 PR），把測試產生的 Word／Excel 成對樣本存成 artifact（保留 7 天）；內容只有自行編寫的虛構樣本。
+- 每次執行 CI 時，把測試產生的 Word／Excel 成對樣本存成 artifact（保留 7 天）；內容只有自行編寫的虛構樣本。
   repo 公開之前要改成只對本 repo 的分支上傳。
 - 在 `main` 與手動觸發時，把未簽章的 `.msix` 存成 artifact（保留 7 天）。
 - 手動執行「乾淨環境測試」時，把測試報告與截圖存成 artifact（保留 7 天）；內容只有自行編寫的虛構測試資料。
